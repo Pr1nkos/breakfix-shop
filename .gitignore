@@ -31,3 +31,10 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Python
+__pycache__/
+*.pyc
+*.sqlite3
+.venv/
+venv/
