@@ -11,7 +11,7 @@ import static com.breakfix.shop.redlab.Labs.*;
 class ApiFieldsLab {
     record Input(boolean owner, boolean allowedFields, boolean serverPrice) {}
 
-    @Bean
+    @Bean("exercise-api-fields")
     Exercise apiFieldsLab() {
         return Labs.<Input>build("api-fields", "Разрешённые поля заказа", "API",
             "Можно ли сохранить заказ? Требуются владелец, только разрешённые поля и рассчитанная сервером цена.",
