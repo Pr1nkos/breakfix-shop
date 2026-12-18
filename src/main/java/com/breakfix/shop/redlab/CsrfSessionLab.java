@@ -11,7 +11,7 @@ import static com.breakfix.shop.redlab.Labs.*;
 class CsrfSessionLab {
     record Input(boolean activeSession, boolean isPost, boolean csrfMatches) {}
 
-    @Bean
+    @Bean("exercise-csrf-session")
     Exercise csrfSessionLab() {
         return Labs.<Input>build("csrf-session", "Изменение профиля", "CSRF",
             "Разрешить ли изменение адреса в приложении с cookie? Требуются активная сессия, POST и действующий CSRF-токен этой сессии.",
