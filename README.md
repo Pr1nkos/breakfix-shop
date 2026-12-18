@@ -24,7 +24,10 @@ export JAVA_HOME=/path/to/jdk-21     # Windows: set JAVA_HOME=C:\path\to\jdk-21
 ./mvnw spring-boot:run
 ```
 
-The app listens on http://localhost:8080.
+The lab listens on http://127.0.0.1:8080 by default. Keep it on a local,
+isolated workstation with disposable data. Do not expose it through a proxy,
+tunnel or public container port. Spring environment overrides can change
+the bind address. Run `./mvnw test` with no overrides to check the default.
 
 Demo accounts (in memory):
 
