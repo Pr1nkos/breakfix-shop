@@ -11,7 +11,7 @@ import static com.breakfix.shop.redlab.Labs.*;
 class WsOriginLab {
     record Input(boolean originAllowed, boolean validSession, boolean validNonce) {}
 
-    @Bean
+    @Bean("exercise-ws-origin")
     Exercise wsOriginLab() {
         return Labs.<Input>build("ws-origin", "Источник подключения", "WebSocket",
             "Разрешить ли канал с cookie? Требуются точное совпадение разрешённого origin, действующая сессия и токен рукопожатия.",
