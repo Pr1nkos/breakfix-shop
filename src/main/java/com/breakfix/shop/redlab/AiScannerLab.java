@@ -11,7 +11,7 @@ import static com.breakfix.shop.redlab.Labs.*;
 class AiScannerLab {
     record Input(boolean trustedSource, boolean redacted, boolean approved) {}
 
-    @Bean
+    @Bean("exercise-ai-scanner")
     Exercise aiScannerLab() {
         return Labs.<Input>build("ai-scanner", "Публикация отчёта сканера", "AI Security",
             "Выпустить ли отчёт? Проверьте источник, удаление чувствительных данных и утверждение публикации человеком.",
