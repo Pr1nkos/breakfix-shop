@@ -11,7 +11,7 @@ import static com.breakfix.shop.redlab.Labs.*;
 class ApiParametersLab {
     record Input(boolean knownKey, boolean singleValue, boolean encoded) {}
 
-    @Bean
+    @Bean("exercise-api-parameters")
     Exercise apiParametersLab() {
         return Labs.<Input>build("api-parameters", "Однозначность параметров", "API",
             "Принять ли параметры запроса? Имя должно быть известным, значение единственным и корректно закодированным для следующего сервиса.",
