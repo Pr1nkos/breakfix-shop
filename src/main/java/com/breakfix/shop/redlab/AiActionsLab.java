@@ -11,7 +11,7 @@ import static com.breakfix.shop.redlab.Labs.*;
 class AiActionsLab {
     record Input(boolean allowedTool, boolean canEdit, boolean confirmed) {}
 
-    @Bean
+    @Bean("exercise-ai-actions")
     Exercise aiActionsLab() {
         return Labs.<Input>build("ai-actions", "Подтверждение действий", "AI Security",
             "Можно ли выполнить действие от имени пользователя? Нужны разрешённый инструмент, право на объект и согласие на конкретное действие.",
