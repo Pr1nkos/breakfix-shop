@@ -11,7 +11,7 @@ import static com.breakfix.shop.redlab.Labs.*;
 class ApiRetiredLab {
     record Input(boolean activeRoute, boolean allowedMethod, boolean canWrite) {}
 
-    @Bean
+    @Bean("exercise-api-retired")
     Exercise apiRetiredLab() {
         return Labs.<Input>build("api-retired", "Жизненный цикл метода", "API",
             "Доступен ли метод изменения каталога? Проверьте активность маршрута, разрешённый HTTP-метод и право записи.",
