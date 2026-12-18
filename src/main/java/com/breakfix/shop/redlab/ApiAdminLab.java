@@ -11,7 +11,7 @@ import static com.breakfix.shop.redlab.Labs.*;
 class ApiAdminLab {
     record Input(boolean authenticated, boolean admin, boolean sameTenant) {}
 
-    @Bean
+    @Bean("exercise-api-admin")
     Exercise apiAdminLab() {
         return Labs.<Input>build("api-admin", "Права на административный метод", "API",
             "Разрешить ли изменение пользователя? Операция требует подтверждённой сессии, административного права и совпадения организации.",
