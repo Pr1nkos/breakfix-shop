@@ -11,7 +11,7 @@ import static com.breakfix.shop.redlab.Labs.*;
 class WsHandshakeLab {
     record Input(boolean trustedProxy, boolean headersReplaced, boolean verifiedIdentity) {}
 
-    @Bean
+    @Bean("exercise-ws-handshake")
     Exercise wsHandshakeLab() {
         return Labs.<Input>build("ws-handshake", "Доверие к шлюзу", "WebSocket",
             "Доверять ли данным о клиенте? Их должен передать проверенный шлюз после очистки внешних заголовков и проверки идентичности.",
