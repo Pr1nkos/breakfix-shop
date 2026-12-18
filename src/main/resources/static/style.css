@@ -1,0 +1,36 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f6f6f3;color:#20232b;font:15px/1.5 "Segoe UI",sans-serif}
+header,main,.line,label,nav button,#result div{display:flex;align-items:center;gap:14px}
+header{background:#191d26;color:white;padding:16px 6%;border-bottom:3px solid #e5493a}
+header strong{font-size:23px;letter-spacing:-1px}
+i{background:#ed4c3b;border-radius:8px;padding:3px 10px;margin-right:6px}
+header span{color:#acb3c2;border-left:1px solid #494d58;padding-left:16px}
+header small{margin-left:auto;color:#99ddc1}
+main{align-items:flex-start;max-width:1160px;margin:32px auto;padding:0 24px;gap:30px}
+aside{width:290px;flex-shrink:0;padding:12px 0}
+.line,#result div{justify-content:space-between}
+progress{width:100%;height:8px;accent-color:#db4032;margin:13px 0 20px}
+button{border:none;background:none;cursor:pointer;font:inherit;color:inherit;padding:12px;border-radius:9px}
+button:disabled{opacity:.55;cursor:default}
+nav button{width:100%;text-align:left;padding:11px 9px;font-size:14px}
+nav small,output,code{font:14px/1.6 Consolas,monospace}
+nav small{min-width:18px;color:#777e8d}
+nav [aria-current=true]{background:#ffe5df;color:#a0291b;font-weight:600}
+button:hover{background:#ebece9}
+section{flex:1;min-width:0;background:white;border-radius:18px;padding:32px 38px;border:1px solid #dedfdc}
+#category{color:#bc392d;text-transform:uppercase;letter-spacing:1.6px;font-size:12px}
+#status{color:#276656;background:#ecf6f1;padding:4px 11px;border-radius:16px;font-size:13px}
+h1{font-size:32px;line-height:1.15;letter-spacing:-.8px;margin:13px 0}
+h2{font-size:17px;margin:24px 0 12px}
+blockquote{border-left:3px solid #d5aa47;background:#fff9ed;margin:20px 0;padding:13px 16px}
+label{padding:14px 12px;border:1px solid #dde1e6;border-radius:10px;cursor:pointer;margin:9px 0;accent-color:#cf362a}
+label:has(:checked){background:#fff5f2;border-color:#e35444}
+code{overflow-wrap:anywhere;white-space:pre-wrap}
+#options{margin-bottom:20px}
+#run{background:#c6382b;color:white;padding:13px 21px;font-weight:600}
+#result div{padding:8px 12px;margin:4px 0;border-radius:6px;font-size:14px}
+.pass{color:#166553;background:#edf8f3}
+.fail,#error{background:#fff0eb;color:#ad3024}
+details{border-top:1px solid #e8e8e8;margin-top:24px;padding-top:16px;color:#515e72}
+summary{cursor:pointer}a{color:#a52d23}
+@media(max-width:800px){main{display:block;margin:10px auto;padding:0 12px}aside{width:100%}nav{display:flex;overflow:auto}nav button{white-space:nowrap}section{padding:18px}header span{display:none}h1{font-size:25px}progress{margin-bottom:6px}.line{flex-wrap:wrap}}

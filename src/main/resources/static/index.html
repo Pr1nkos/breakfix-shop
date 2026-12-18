@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>RedLab · Java Security</title>
+<link rel="stylesheet" href="/style.css">
+<script defer src="/app.js"></script>
+</head>
+<body>
+<header><strong><i>R</i> RedLab</strong><span>Java Security</span><small>● &nbsp; Локальный стенд</small></header>
+<main>
+<aside><div class="line"><b>Лаборатории</b><output id="score"></output></div><progress id="progress"></progress><nav></nav></aside>
+<section>
+<div class="line"><b id="category"></b><span id="status"></span></div>
+<h1></h1><p id="task"></p>
+<blockquote id="evidence"></blockquote>
+<h2>Выберите правило Java</h2>
+<div id="options"></div>
+<div class="line"><button id="run">▶ &nbsp; Проверить решение</button><button id="next">Следующая →</button></div>
+<div id="result" aria-live="polite"></div>
+<a id="export" hidden download="redlab-finding.json">Скачать замечание для SecureTrack ↓</a>
+<details><summary>Журнал попыток</summary><div id="events"></div></details>
+<p id="error" role="alert"></p>
+</section>
+</main>
+</body></html>
