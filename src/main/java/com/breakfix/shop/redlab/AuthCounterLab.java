@@ -11,7 +11,7 @@ import static com.breakfix.shop.redlab.Labs.*;
 class AuthCounterLab {
     record Input(boolean sameAccount, boolean validPassword, boolean secondStepComplete) {}
 
-    @Bean
+    @Bean("exercise-auth-counter")
     Exercise authCounterLab() {
         return Labs.<Input>build("auth-counter", "Счётчик отказов", "Authentication",
             "Можно ли очистить счётчик отказов учётной записи? Нужен успешный вход именно в эту запись с завершением всех этапов.",
