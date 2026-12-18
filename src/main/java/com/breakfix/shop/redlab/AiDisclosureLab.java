@@ -11,7 +11,7 @@ import static com.breakfix.shop.redlab.Labs.*;
 class AiDisclosureLab {
     record Input(boolean canRead, boolean sameTenant, boolean publicField) {}
 
-    @Bean
+    @Bean("exercise-ai-disclosure")
     Exercise aiDisclosureLab() {
         return Labs.<Input>build("ai-disclosure", "Границы доступа ассистента", "AI Security",
             "Можно ли вернуть фрагмент документа? Требуются права читателя, его организация и разрешение на использование этого поля.",
